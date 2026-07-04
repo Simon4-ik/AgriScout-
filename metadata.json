@@ -1,0 +1,11 @@
+{
+  "name": "AgriScout",
+  "description": "An AI-powered crop diagnosis and weather-aware treatment planner for smallholder farmers.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
